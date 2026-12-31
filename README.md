@@ -73,15 +73,4 @@ The project uses e-commerce data containing customer, product, order and order i
 
 Developed an interactive Power BI dashboard to monitor e-commerce business performance, understand customer behaviour, analyse product sales and support data-driven business decisions.
 
-## How to Open the Project
-
-1. Download the `.pbix` file from this repository.
-2. Open Microsoft Power BI Desktop.
-3. Open the downloaded Power BI project.
-4. If required, update the data source paths through **Transform Data → Data Source Settings**.
-
-## Skills Demonstrated
-
-Power BI | Power Query | DAX | Data Cleaning | Data Modelling | KPI Development | Dashboard Design | Business Insights
-
 **Author: Sridevi Entha **
